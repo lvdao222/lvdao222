@@ -6,7 +6,7 @@
 ## 🚀 关于我 (About Me)
 专注于 Python 学习与自动化脚本开发。这个仓库记录了我的 GitHub 开启之旅。
 
-## 博客 (blog)
+## 🌐 博客 (blog)
 **https://lvdao-nya.xyz**
 
 ## 🛠 正在学习 (Learning)
