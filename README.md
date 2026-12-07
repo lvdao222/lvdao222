@@ -1,6 +1,6 @@
 # Hi, I'm lvdao222 👋
 
-[![lvdao222's GitHub stats](https://github-readme-stats.vercel.app/api?username=lvdao222&show_icons=true&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
+[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=lvdao222)](https://github.com/stats-organization/github-stats-extended)
 
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=lvdao222&layout=compact&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
 ## 🚀 关于我 (About Me)
