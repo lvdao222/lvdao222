@@ -1,17 +1,33 @@
-# Hi, I'm lvdao222 👋
+<div align="center">
 
-[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=lvdao222)](https://github.com/stats-organization/github-stats-extended)
+# 🐾 欢迎来到 lvdao 的窝喵 ~
 
-[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=lvdao222&layout=compact&theme=radical)](https://github.com/stats-organization/github-readme-stats)
-## 🚀 关于我 (About Me)
-专注于 Python 学习与自动化脚本开发。这个仓库记录了我的 GitHub 开启之旅。
+**是正在折腾各种奇奇怪怪开源工具的开发者喵！**
 
-## 🌐 博客 (blog)
-**https://lvdao-nya.xyz**
+[![Blog](https://img.shields.io/badge/秘密基地-lvdao--nya.xyz-ff69b4?style=for-the-badge&logo=astro&logoColor=white)](https://lvdao-nya.xyz)
 
-## 🛠 正在学习 (Learning)
-- **Python**: 基础语法与自动化
-- **Git**: 仓库管理与版本控制
+</div>
 
-## 📈 我的成就 (Stats)
-参与腾讯QQ智能体开发
+---
+
+### 🐱 喵呜，这里是关于我 (About Me)
+
+- 🐾 平时最喜欢抱着 **OnePlus 13** 编译 GKI 内核、调教 KernelSU / SuSFS，顺手写写 Zygisk 模块喵~
+- 💻 写过开源邮件工具，也折腾本地 AI 和语音合成，拒绝臃肿软件，只留轻巧好用的小玩意！
+- 🌐 博客建在 **[lvdao-nya.xyz](https://lvdao-nya.xyz)**，没事会往里面塞点折腾笔记喵。
+- 🐟 至于下面的语言统计为什么长那样……肯定是代码库里的依赖文件偷偷搞鬼，才不是因为摸鱼呢喵！
+
+---
+
+### 🧶 爪印与玩具箱 (Repositories)
+
+- **[`oneplus13-a17-kernel-docs`](https://github.com/lvdao222/oneplus13-a17-kernel-docs)** —— 一加 13 (SM8750) 的内核编译记录与踩坑指南，都是宝贵的爪印~
+
+---
+
+### 📊 战绩面板 (Stats)
+
+<div align="center">
+  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=lvdao222&show_icons=true&theme=radical&hide_border=true" />
+  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lvdao222&layout=compact&theme=radical&hide_border=true" />
+</div>
