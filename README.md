@@ -10,9 +10,9 @@
 
 ---
 
-### 🐱 喵呜，这里是关于我 (About Me)
+### 🐱 关于我 (About Me)
 
-- 🐾 平时最喜欢抱着 **OnePlus 13** 编译 GKI 内核、调教 KernelSU / SuSFS，顺手写写 Zygisk 模块喵~
+- 🐾 平时最喜欢抱着 **OnePlus 13**
 - 💻 写过开源邮件工具，也折腾本地 AI 和语音合成，拒绝臃肿软件，只留轻巧好用的小玩意！
 - 🌐 博客建在 **[lvdao-nya.xyz](https://lvdao-nya.xyz)**，没事会往里面塞点折腾笔记喵。
 - 🐟 至于下面的语言统计为什么长那样……肯定是代码库里的依赖文件偷偷搞鬼，才不是因为摸鱼呢喵！
@@ -25,9 +25,14 @@
 
 ---
 
-### 📊 战绩面板 (Stats)
+### 📊 战绩面板
 
 <div align="center">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=lvdao222&show_icons=true&theme=radical&hide_border=true" />
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lvdao222&layout=compact&theme=radical&hide_border=true" />
+  <a href="https://github.com/stats-organization/github-stats-extended">
+    <img height="160em" src="https://github-stats-extended.vercel.app/api?username=lvdao222&show_icons=true&theme=radical&hide_border=true" alt="lvdao222's GitHub stats" />
+  </a>
+  <a href="https://github.com/stats-organization/github-stats-extended">
+    <img height="160em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=lvdao222&layout=compact&theme=radical&hide_border=true" alt="Top Langs" />
+  </a>
 </div>
+
