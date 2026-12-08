@@ -2,7 +2,8 @@
 
 # 🐾 欢迎来到 lvdao 的窝喵 ~
 *Welcome to lvdao's little nest!*
-**是正在折腾各种奇奇怪怪开源工具的开发者喵！**
+
+**正在折腾各种奇奇怪怪开源工具的猫猫！**
 
 [![Blog](https://img.shields.io/badge/秘密基地-lvdao--nya.xyz-ff69b4?style=for-the-badge&logo=astro&logoColor=white)](https://lvdao-nya.xyz)
 
