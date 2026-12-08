@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🐾 欢迎来到 lvdao 的窝喵 ~
-
+*Welcome to lvdao's little nest!*
 **是正在折腾各种奇奇怪怪开源工具的开发者喵！**
 
 [![Blog](https://img.shields.io/badge/秘密基地-lvdao--nya.xyz-ff69b4?style=for-the-badge&logo=astro&logoColor=white)](https://lvdao-nya.xyz)
@@ -12,8 +12,7 @@
 
 ### 🐱 关于我 (About Me)
 
-- 🐾 平时最喜欢抱着 **OnePlus 13**
-- 💻 写过开源邮件工具，也折腾本地 AI 和语音合成，拒绝臃肿软件，只留轻巧好用的小玩意！
+- 🐾 平时最喜欢抱着 **OnePlus 13** 喵。
 - 🌐 博客建在 **[lvdao-nya.xyz](https://lvdao-nya.xyz)**，没事会往里面塞点折腾笔记喵。
 - 🐟 至于下面的语言统计为什么长那样……肯定是代码库里的依赖文件偷偷搞鬼，才不是因为摸鱼呢喵！
 
@@ -25,7 +24,7 @@
 
 ---
 
-### 📊 战绩面板
+### 📊 战绩面板（Stats Panel）
 
 <div align="center">
   <a href="https://github.com/stats-organization/github-stats-extended">
