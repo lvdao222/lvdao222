@@ -19,6 +19,12 @@
 
 ---
 
+### 📧 找到我 （Reach me）
+
+- **[`Social links`](https://lvdao-nya.xyz/go/l)**
+
+---
+
 ### 🧶 爪印与玩具箱 (Repositories)
 
 - **[`oneplus13-a17-kernel-docs`](https://github.com/lvdao222/oneplus13-a17-kernel-docs)** —— 一加 13 (SM8750) 的内核编译记录与踩坑指南，都是宝贵的爪印~
