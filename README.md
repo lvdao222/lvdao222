@@ -21,7 +21,7 @@
 
 ### 📧 找到我 （Reach me）
 
-- **[`Social links`](https://lvdao-nya.xyz/go/l)**
+- **[`Social links`](https://lvdao-nya.xyz/go)**
 
 ---
 
